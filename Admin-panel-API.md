@@ -111,14 +111,16 @@
   - [ ] (7.1) Список участников
   - [ ] (7.2) Расписание встреч на событие
   - [ ] (7.3) Расписание на подписки  
-        макет: https://cbtatg.axshare.com/#p=topic__edit_  
+        макет: [https://cbtatg.axshare.com/#p=topic__edit_](https://cbtatg.axshare.com/#p=topic__edit_)  
         Platform Front-end / Upcoming events
         
         getUpcomingEvents(topicId)
         API: { TODO ? }
 
-        getEventInfo() ?
-        getEventParticipants() ?
+        getEventInfo(eventId) ?
+        getEventParticipants(eventId) ?
+        getUserInfo(userId)
+
 
         [почему в макете Participants=5?]
 
