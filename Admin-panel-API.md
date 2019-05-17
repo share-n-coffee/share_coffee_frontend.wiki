@@ -89,9 +89,7 @@
          макет: https://cbtatg.axshare.com/#p=topic__edit_  
          Platform Front-end / Description
 
-        [в чём разница между Topic и Event и как это отображено в базе и API?]
-
-        createTopic?/Event?(*fields)
+        createTopic(*fields)
 
         fields:
             title
@@ -117,10 +115,11 @@
 
         getEventInfo(eventId) ?
         getEventParticipants(eventId) ?
-        getUserInfo(userId)
+        getUserInfo(userId) ?
 
 
         [почему в макете Participants=5?]
 
 * [ ] (8) Предусмотреть возможность авторизации админа через telegram. То есть любому пользователю может быть выставлен флаг админа и он сможет логинясь через telegram видеть админку.
 * [ ] (9) 404
+* [ ] (10) логирование
