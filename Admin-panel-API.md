@@ -89,7 +89,7 @@
          макет: https://cbtatg.axshare.com/#p=topic__edit_  
          Platform Front-end / Description
 
-        createTopic(*fields)
+        createTopic(*fields) [в задании есть создание события, но нет кнопки в макете]
 
         fields:
             title
@@ -102,15 +102,18 @@
 
         API: { TODO }
 
+        updateTopic(topicId, *fields) ? [в задании про изменение события ничего нет; в макете есть кнопка Edit]
+        API: { TODO ? }
+
 * [ ] (7) Детали события
 
   - [ ] (7.1) Список участников
   - [ ] (7.2) Расписание встреч на событие
   - [ ] (7.3) Расписание на подписки  
-        макет: [https://cbtatg.axshare.com/#p=topic__edit_](https://cbtatg.axshare.com/#p=topic__edit_)  
-        Platform Front-end / Upcoming events
-        
-        getUpcomingEvents(topicId)
+         макет: [https://cbtatg.axshare.com/#p=topic\__edit_](https://cbtatg.axshare.com/#p=topic__edit_)  
+         Platform Front-end / Upcoming events
+          
+         getUpcomingEvents(topicId)
         API: { TODO ? }
 
         getEventInfo(eventId) ?
@@ -120,6 +123,6 @@
 
         [почему в макете Participants=5?]
 
-* [ ] (8) Предусмотреть возможность авторизации админа через telegram. То есть любому пользователю может быть выставлен флаг админа и он сможет логинясь через telegram видеть админку.
-* [ ] (9) 404
-* [ ] (10) логирование
+- [ ] (8) Предусмотреть возможность авторизации админа через telegram. То есть любому пользователю может быть выставлен флаг админа и он сможет логинясь через telegram видеть админку.
+- [ ] (9) 404
+- [ ] (10) логирование
